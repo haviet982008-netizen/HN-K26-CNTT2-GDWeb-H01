@@ -30,9 +30,9 @@
 
 | Bề rộng | Số thẻ trên hàng đầu | Chiều rộng thẻ đầu tiên (px) | Trang có cuộn ngang không |
 |---|---|---|---|
-| 390px |3 |862 | Không|
-| 768px |3 |862 |Không |
-| 1280px | 3| 1100| Không|
+| 390px |1 |862 | Không|
+| 768px |1 |862 |Không |
+| 1280px | 1| 1100| Không|
 
 Nếu số đo khác yêu cầu ở Mục 4.7, ghi chỗ sai và nguyên nhân:
 
