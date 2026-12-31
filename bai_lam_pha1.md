@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 06
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:**Tạ Hà Việt
+- **Lớp:**CNTT2
 - **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Hệ điều hành (Windows/macOS):**Window
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**Chrome
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục doithong. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
